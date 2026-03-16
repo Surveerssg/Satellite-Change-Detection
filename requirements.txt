@@ -1,0 +1,8 @@
+streamlit
+pymongo[srv]
+pillow
+pandas
+plotly
+pydeck
+scikit-learn
+python-dotenv
